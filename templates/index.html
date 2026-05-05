@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iris Flower Classifier</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <h1>Iris Flower Classification</h1>
+        <p class="subtitle">Enter flower measurements to predict the Iris class.</p>
+
+        <form id="predict-form" class="card">
+            <label for="sepal_length">Sepal Length</label>
+            <input id="sepal_length" name="sepal_length" type="number" step="any" placeholder="e.g. 5.1" required>
+
+            <label for="sepal_width">Sepal Width</label>
+            <input id="sepal_width" name="sepal_width" type="number" step="any" placeholder="e.g. 3.5" required>
+
+            <label for="petal_length">Petal Length</label>
+            <input id="petal_length" name="petal_length" type="number" step="any" placeholder="e.g. 1.4" required>
+
+            <label for="petal_width">Petal Width</label>
+            <input id="petal_width" name="petal_width" type="number" step="any" placeholder="e.g. 0.2" required>
+
+            <button id="predict-btn" type="submit">Predict</button>
+        </form>
+
+        <div id="result" class="result" aria-live="polite"></div>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
